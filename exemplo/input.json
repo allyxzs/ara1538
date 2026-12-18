@@ -1,0 +1,33 @@
+{
+  "referenceDate": "2026-12-18",
+  "denialDate": "2026-12-08",
+  "appealWindowDays": 30,
+  "treatment": "MRI with contrast (fictional)",
+  "documents": [
+    {
+      "label": "Written denial letter",
+      "required": true,
+      "done": true
+    },
+    {
+      "label": "Doctor report and prescription",
+      "required": true,
+      "done": true
+    },
+    {
+      "label": "Contract / coverage excerpt",
+      "required": true,
+      "done": false
+    },
+    {
+      "label": "Previous exam results",
+      "required": true,
+      "done": false
+    },
+    {
+      "label": "Protocol numbers log",
+      "required": false,
+      "done": true
+    }
+  ]
+}
